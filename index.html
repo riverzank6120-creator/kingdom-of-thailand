@@ -1,1 +1,322 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KING DOM OF THAILAND (KTH)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Prompt', sans-serif;
+      background-color: #0b1120;
+      color: #f8fafc;
+    }
+    .kth-hero {
+      background:
+        radial-gradient(circle at top, rgba(234, 179, 8, 0.16), transparent 55%),
+        linear-gradient(135deg, #0f172a 0%, #172554 55%, #0f172a 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
 
+  <!-- แถบนำทางหลัก (จัดกลุ่มไม่ให้ล้นจอ) -->
+  <header class="bg-slate-950/95 border-b border-slate-800 sticky top-0 z-50 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <button onclick="openSection('home')" class="flex items-center gap-3 text-left shrink-0">
+        <span class="w-10 h-10 rounded-full bg-amber-400 text-slate-950 font-bold flex items-center justify-center text-sm shadow">
+          KTH
+        </span>
+        <div>
+          <div class="text-sm font-bold text-white tracking-wide">KING DOM OF THAILAND</div>
+          <div class="text-[11px] text-amber-400">เว็บไซต์ศูนย์กลางราชอาณาจักร</div>
+        </div>
+      </button>
+
+      <nav class="hidden lg:flex items-center gap-5 text-sm text-slate-300">
+        <button onclick="openSection('home')" class="hover:text-amber-400 transition">หน้าแรก</button>
+        <button onclick="openSection('monarchy')" class="hover:text-amber-400 transition">สถาบันฯ</button>
+        <button onclick="openSection('government')" class="hover:text-amber-400 transition">รัฐบาล</button>
+        <button onclick="openSection('parliament')" class="hover:text-amber-400 transition">รัฐสภา</button>
+        <button onclick="openSection('ministries')" class="hover:text-amber-400 transition">กระทรวง</button>
+        <button onclick="openSection('law')" class="hover:text-amber-400 transition">กฎหมาย</button>
+        <button onclick="openSection('services')" class="hover:text-amber-400 transition">บริการผู้เล่น</button>
+        <button onclick="openSection('support')" class="hover:text-amber-400 transition">ติดต่อ</button>
+      </nav>
+
+      <button onclick="openSection('all-menu')" class="px-3 py-1.5 rounded bg-amber-400 text-slate-950 text-xs font-semibold hover:bg-amber-300 transition shrink-0">
+        สารบัญ 14 หมวด
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-8">
+
+    <!-- 1. หน้าแรก -->
+    <section id="sec-home" class="sec-panel space-y-8">
+      <div class="kth-hero border border-amber-500/30 rounded-2xl p-8 md:p-12 text-center shadow-xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 text-xs font-medium mb-3">
+          ศูนย์กลางข้อมูลและบริการอย่างเป็นทางการ
+        </span>
+        <h1 class="text-3xl md:text-5xl font-bold text-white mb-3">KING DOM OF THAILAND (KTH)</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto text-sm md:text-base mb-6">
+          รวมข้อมูลสถาบันพระมหากษัตริย์ รัฐบาล รัฐสภา หน่วยงานราชการ กฎหมาย ความมั่นคง การพัฒนาแมพ และระบบบริการผู้เล่น
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button onclick="openSection('services')" class="px-5 py-2.5 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300 transition">
+            ยื่นคำร้อง / ติดตามคำร้อง
+          </button>
+          <button onclick="openSection('all-menu')" class="px-5 py-2.5 rounded-lg bg-slate-800 text-white border border-slate-700 text-sm hover:bg-slate-700 transition">
+            ดูผังทั้งหมด 14 หมวด
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-xl font-bold text-amber-400 mb-4">ข่าวสารสำคัญ</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+            <div class="text-xs text-amber-400 font-medium mb-1">ประกาศล่าสุด</div>
+            <h3 class="font-semibold text-white mb-2">อัปเดตประกาศทางการ KTH</h3>
+            <p class="text-xs text-slate-400">ตรวจสอบประกาศคำสั่งและระเบียบปฏิบัติล่าสุดของราชอาณาจักร</p>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+            <div class="text-xs text-sky-400 font-medium mb-1">ข่าวพระราชสำนัก</div>
+            <h3 class="font-semibold text-white mb-2">กำหนดการและข่าวพระราชสำนัก</h3>
+            <p class="text-xs text-slate-400">ติดตามข่าวสาร พระราชกรณียกิจ และพระราชพิธีสำคัญ</p>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+            <div class="text-xs text-emerald-400 font-medium mb-1">ข่าวรัฐบาล</div>
+            <h3 class="font-semibold text-white mb-2">ความคืบหน้าและมติคณะรัฐมนตรี</h3>
+            <p class="text-xs text-slate-400">สรุปนโยบาย การบริหารงาน และประกาศจากฝ่ายบริหาร</p>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+            <div class="text-xs text-purple-400 font-medium mb-1">ข่าวรัฐสภา</div>
+            <h3 class="font-semibold text-white mb-2">วาระการประชุมและร่างกฎหมาย</h3>
+            <p class="text-xs text-slate-400">ติดตามการดำเนินงานของสภาผู้แทนราษฎรและวุฒิสภา</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- หน้าสารบัญรวม 14 หมวดสำหรับกดเข้าได้ทันที -->
+    <section id="sec-all-menu" class="sec-panel hidden space-y-6">
+      <div class="flex items-center justify-between">
+        <h2 class="text-2xl font-bold text-amber-400">แผนผังเชื่อมโยงทั้ง 14 หมวด</h2>
+        <button onclick="openSection('home')" class="text-sm text-slate-300 hover:text-amber-400">← กลับหน้าแรก</button>
+      </div>
+      <div id="allMenuGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- พื้นที่แสดงหมวดที่ 2 - 14 แบบไดนามิก -->
+    <section id="sec-dynamic" class="sec-panel hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+        <div>
+          <span id="dynBadge" class="text-xs text-amber-400 font-medium"></span>
+          <h2 id="dynTitle" class="text-2xl font-bold text-white"></h2>
+        </div>
+        <button onclick="openSection('home')" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-xs text-slate-200">
+          ← กลับหน้าแรก
+        </button>
+      </div>
+
+      <!-- แท็บหัวข้อย่อย -->
+      <div id="dynTabs" class="flex flex-wrap gap-2"></div>
+
+      <!-- เนื้อหาหัวข้อย่อย -->
+      <div id="dynContent" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4"></div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-950 border-t border-slate-800 py-5 text-center text-xs text-slate-500">
+    KING DOM OF THAILAND (KTH) — ระบบผังเว็บไซต์ศูนย์กลาง
+  </footer>
+
+  <script>
+    const siteSections = {
+      monarchy: {
+        num: 'หมวดที่ 2',
+        title: 'สถาบันพระมหากษัตริย์',
+        subs: ['พระราชประวัติ', 'พระราชกรณียกิจ', 'พระราชดำรัส', 'พระราชพิธี', 'สำนักพระราชวัง', 'พระบรมวงศานุวงศ์']
+      },
+      government: {
+        num: 'หมวดที่ 3',
+        title: 'รัฐบาลและการบริหาร',
+        subs: ['นายกรัฐมนตรี', 'คณะรัฐมนตรี', 'สำนักนายกรัฐมนตรี', 'นโยบายรัฐบาล', 'มติคณะรัฐมนตรี']
+      },
+      parliament: {
+        num: 'หมวดที่ 4',
+        title: 'รัฐสภา',
+        subs: ['สภาผู้แทนราษฎร', 'วุฒิสภา', 'ประธานรัฐสภา', 'สมาชิกสภา', 'การประชุม', 'ร่างกฎหมาย', 'คณะกรรมาธิการ']
+      },
+      ministries: {
+        num: 'หมวดที่ 5',
+        title: 'กระทรวงและหน่วยงานราชการ',
+        subs: ['กระทรวงกลาโหม', 'กระทรวงมหาดไทย', 'กระทรวงการคลัง', 'กระทรวงยุติธรรม', 'กระทรวงคมนาคม', 'สำนักงานตำรวจแห่งชาติ', 'หน่วยงานอื่น ๆ']
+      },
+      law: {
+        num: 'หมวดที่ 6',
+        title: 'กฎหมายและกระบวนการยุติธรรม',
+        subs: ['รัฐธรรมนูญ', 'พระราชบัญญัติ', 'พระราชกำหนด', 'พระราชกฤษฎีกา', 'กฎกระทรวง', 'ศาลยุติธรรม', 'สำนักงานอัยการสูงสุด', 'ราชกิจจานุเบกษา']
+      },
+      news: {
+        num: 'หมวดที่ 7',
+        title: 'ข่าวสารและประชาสัมพันธ์',
+        subs: ['ข่าวพระราชสำนัก', 'ข่าวรัฐบาล', 'ข่าวรัฐสภา', 'แถลงการณ์']
+      },
+      services: {
+        num: 'หมวดที่ 8',
+        title: 'บริการผู้เล่น',
+        subs: ['ยื่นคำร้อง', 'ร้องเรียน', 'ติดตามคำร้อง', 'ติดต่อหน่วยงาน'],
+        interactive: true
+      },
+      transparency: {
+        num: 'หมวดที่ 9',
+        title: 'ข้อมูลและความโปร่งใส',
+        subs: ['โครงสร้างหน่วยงาน', 'งบประมาณแผ่นดิน', 'รายงานผลการปฏิบัติงาน']
+      },
+      security: {
+        num: 'หมวดที่ 10',
+        title: 'ความมั่นคงแห่ง KING DOM OF THAILAND',
+        subs: ['กองทัพบก', 'กองทัพเรือ', 'กองทัพอากาศ', 'สำนักงานตำรวจแห่งชาติ']
+      },
+      foreign: {
+        num: 'หมวดที่ 11',
+        title: 'การต่างประเทศ',
+        subs: ['กระทรวงการต่างประเทศ']
+      },
+      'economy-map': {
+        num: 'หมวดที่ 12',
+        title: 'เศรษฐกิจและการพัฒนาแมพ',
+        subs: ['งบประมาณแผ่นดิน', 'สถิติเศรษฐกิจ', 'การพัฒนาแมพ']
+      },
+      about: {
+        num: 'หมวดที่ 13',
+        title: 'เกี่ยวกับ KING DOM OF THAILAND (KTH)',
+        subs: ['ประวัติศาสตร์', 'ธงชาติ', 'ตราแผ่นดิน', 'เพลงชาติ', 'เขตการปกครอง', 'จังหวัดและเมือง', 'วัฒนธรรม']
+      },
+      support: {
+        num: 'หมวดที่ 14',
+        title: 'ติดต่อและช่วยเหลือ',
+        subs: ['ติดต่อสำนักงานนายกรัฐมนตรี', 'ติดต่อหน่วยราชการ', 'ศูนย์ช่วยเหลือ', 'แจ้งปัญหาเว็บไซต์', 'นโยบายความเป็นส่วนตัว']
+      }
+    };
+
+    const requestsDB = {};
+
+    function openSection(key) {
+      document.querySelectorAll('.sec-panel').forEach(el => el.classList.add('hidden'));
+      if (key === 'home') {
+        document.getElementById('sec-home').classList.remove('hidden');
+      } else if (key === 'all-menu') {
+        renderAllMenu();
+        document.getElementById('sec-all-menu').classList.remove('hidden');
+      } else if (siteSections[key]) {
+        renderSection(key, 0);
+        document.getElementById('sec-dynamic').classList.remove('hidden');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderAllMenu() {
+      const grid = document.getElementById('allMenuGrid');
+      const entries = Object.entries(siteSections);
+      grid.innerHTML = entries.map(([key, sec]) => `
+        <div onclick="openSection('${key}')" class="cursor-pointer bg-slate-900 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-400/50 rounded-xl p-5 transition">
+          <div class="text-xs text-amber-400 font-medium">${sec.num}</div>
+          <h3 class="text-base font-bold text-white mt-0.5 mb-2">${sec.title}</h3>
+          <p class="text-xs text-slate-400 line-clamp-2">${sec.subs.join(' • ')}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderSection(key, subIndex) {
+      const sec = siteSections[key];
+      document.getElementById('dynBadge').textContent = sec.num;
+      document.getElementById('dynTitle').textContent = sec.title;
+
+      const tabsEl = document.getElementById('dynTabs');
+      tabsEl.innerHTML = sec.subs.map((sub, idx) => `
+        <button onclick="renderSection('${key}', ${idx})"
+          class="px-3.5 py-1.5 rounded-lg text-xs font-medium transition ${
+            idx === subIndex
+              ? 'bg-amber-400 text-slate-950 font-semibold'
+              : 'bg-slate-800 text-slate-300 hover:bg-slate-700'
+          }">
+          ${sub}
+        </button>
+      `).join('');
+
+      const activeSub = sec.subs[subIndex];
+      const contentEl = document.getElementById('dynContent');
+
+      if (key === 'services' && (activeSub === 'ยื่นคำร้อง' || activeSub === 'ร้องเรียน')) {
+        contentEl.innerHTML = `
+          <h3 class="text-lg font-bold text-amber-400">${activeSub}</h3>
+          <form onsubmit="createTicket(event, '${activeSub}')" class="space-y-3 max-w-xl">
+            <input id="tkUser" type="text" required placeholder="ชื่อผู้เล่น / รหัสประจำตัว" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white" />
+            <input id="tkTopic" type="text" required placeholder="หัวข้อ${activeSub}" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white" />
+            <textarea id="tkDetail" rows="4" required placeholder="รายละเอียด..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white"></textarea>
+            <button type="submit" class="px-5 py-2 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300">ส่งข้อมูล</button>
+          </form>
+          <div id="tkCreatedMsg" class="text-sm text-emerald-400"></div>
+        `;
+      } else if (key === 'services' && activeSub === 'ติดตามคำร้อง') {
+        contentEl.innerHTML = `
+          <h3 class="text-lg font-bold text-amber-400">ติดตามคำร้อง</h3>
+          <div class="flex flex-col sm:flex-row gap-2 max-w-md">
+            <input id="trackCode" type="text" placeholder="กรอกเลขอ้างอิง เช่น KTH-123456" class="flex-grow bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white" />
+            <button onclick="trackTicket()" class="px-4 py-2 rounded-lg bg-amber-400 text-slate-950 font-semibold text-sm hover:bg-amber-300">ตรวจสอบ</button>
+          </div>
+          <div id="trackResult" class="text-sm text-slate-300"></div>
+        `;
+      } else {
+        contentEl.innerHTML = `
+          <h3 class="text-lg font-bold text-amber-400">${activeSub}</h3>
+          <p class="text-sm text-slate-300">
+            พื้นที่สำหรับแสดงข้อมูล รายชื่อ เอกสาร หรือประกาศของหัวข้อ <strong class="text-white">${activeSub}</strong> ภายใต้หมวด <strong class="text-white">${sec.title}</strong>
+          </p>
+          <div class="grid sm:grid-cols-2 gap-3 pt-2">
+            ${sec.subs.map(item => `
+              <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">
+                หัวข้อในหมวด: <span class="text-amber-300 font-medium">${item}</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+    }
+
+    function createTicket(e, kind) {
+      e.preventDefault();
+      const code = 'KTH-' + Math.floor(100000 + Math.random() * 900000);
+      const user = document.getElementById('tkUser').value.trim();
+      const topic = document.getElementById('tkTopic').value.trim();
+      requestsDB[code] = { kind, user, topic, status: 'รับเรื่องแล้ว / รอเจ้าหน้าที่ตรวจสอบ' };
+      document.getElementById('tkCreatedMsg').innerHTML =
+        `บันทึก${kind}สำเร็จ เลขอ้างอิงของคุณคือ <strong class="font-mono text-amber-300">${code}</strong> (ใช้เลขนี้ในแท็บ "ติดตามคำร้อง" ได้เลย)`;
+      e.target.reset();
+    }
+
+    function trackTicket() {
+      const code = document.getElementById('trackCode').value.trim().toUpperCase();
+      const res = document.getElementById('trackResult');
+      if (!code || !requestsDB[code]) {
+        res.innerHTML = '<span class="text-rose-400">ไม่พบเลขอ้างอิงนี้ในเซสชันปัจจุบัน</span>';
+        return;
+      }
+      const item = requestsDB[code];
+      res.innerHTML = `
+        <div class="p-4 rounded-lg bg-slate-950 border border-slate-700 space-y-1">
+          <div>ประเภท: <strong class="text-white">${item.kind}</strong></div>
+          <div>ผู้ส่ง: <strong class="text-white">${item.user}</strong></div>
+          <div>หัวข้อ: <strong class="text-white">${item.topic}</strong></div>
+          <div>สถานะ: <strong class="text-amber-400">${item.status}</strong></div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
